@@ -46,7 +46,7 @@ export const AutocompleteInput = () => {
       />
       
       {showSuggestions && suggestions.length > 0 && (
-        <div>
+        <div className="suggestions-container">
           {suggestions.map((product) => (
             <button
               key={product.id}

@@ -10,7 +10,7 @@ export const ProductCard = React.memo(({ product }) => {
         <div>
           <div className="price">${product.price}</div>
         </div>
-        <div className="badge instock">In stock</div>
+        <div className="badge instock">{product.inStock ? "In stock" : "Out of stock"}</div>
       </div>
         <div className="rating">
           Rating <span className="muted">{product.rating}</span>
